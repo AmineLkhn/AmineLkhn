@@ -28,19 +28,19 @@ My main technologies are **PHP, MySQL, JavaScript, HTML and CSS**. I'm currently
 
 **Main Technologies**
 
-PHP · MySQL · JavaScript · HTML5 · CSS3
+![Main Technologies](https://skillicons.dev/icons?i=php,mysql,js,html,css&theme=dark)
 
 **Currently Learning**
 
-Laravel · React
+![Currently Learning](https://skillicons.dev/icons?i=laravel,react&theme=dark)
 
 **Exploring**
 
-Tailwind CSS · Bootstrap · Vite
+![Exploring](https://skillicons.dev/icons?i=tailwind,bootstrap,vite&theme=dark)
 
 **Development Tools**
 
-Git · GitHub · Visual Studio Code
+![Development Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)
 
 ---
 
@@ -111,7 +111,9 @@ A Discord bot project built with JavaScript, Node.js and Discord.js.
 
 I'm always happy to connect with other developers, exchange ideas, and learn new things.
 
-[![GitHub](https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0969DA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aminelakhnech)
+[![GitHub](https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn)
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0969DA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aminelakhnech)
 
 ---
 
