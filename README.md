@@ -1,128 +1,201 @@
-<!-- ============================= -->
-<!-- AMINE LKHN | GITHUB PROFILE -->
-<!-- ============================= -->
+\<!-- =====================================================
+&#x20;    AMINE LKHN — GITHUB PROFILE
+&#x20;    Identity: Engineering Mindset
+&#x20;    Theme: Dark / Abstract Blue
+\===================================================== -->
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090D18,50:14213D,100:2563EB&text=AMINE.LKHN&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20IN%20PROGRESS&descAlignY=65&descSize=15&animation=fadeIn" width="100%" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=230&color=0:080D18,45:101F3B,100:174EA6&text=AMINE.LKHN&fontColor=FFFFFF&fontSize=68&fontAlignY=43&desc=SOFTWARE%20DEVELOPMENT%20%7C%20ENGINEERING%20MINDSET&descAlignY=66&descSize=13&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=230\&color=0:080D18,45:101F3B,100:174EA6\&text=AMINE.LKHN\&fontColor=FFFFFF\&fontSize=68\&fontAlignY=43\&desc=SOFTWARE%20DEVELOPMENT%20%7C%20ENGINEERING%20MINDSET\&descAlignY=66\&descSize=13\&animation=fadeIn)" />
 
-<br/>
+\<br/>
 
-<a href="https://github.com/AmineLkhn">
-  <img src="https://komarev.com/ghpvc/?username=AmineLkhn&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
-</a>
+\<a href="[https://github.com/AmineLkhn](https://github.com/AmineLkhn)">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=AmineLkhn&style=flat-square&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=AmineLkhn\&style=flat-square\&color=2563EB\&label=PROFILE+VIEWS)" />
+\</a>
 
-</div>
+\<br/>\<br/>
 
-```bash
-$ whoami
+### Building software with purpose.
 
-Amine Lkhn
-Web Developer | Tunisia
+**Clean Code · Solid Foundations · Better Architecture**
 
-$ cat introduction.txt
-
-Passionate about building websites and web applications.
-Interested in backend development, modern frontend tools,
-and creating useful digital experiences.
-
-Always learning. Always building.
-```
+\</div>
 
 ---
 
 ## `01` — ABOUT ME
 
-- 💻 Interested in Full-Stack Web Development.
-- ⚙️ Working with PHP, MySQL and JavaScript.
-- 🌱 Currently learning Laravel and React.
-- 🎨 Exploring modern frontend development.
-- 🚀 Focused on building practical projects and improving every day.
+Hey, I'm **Amine Lkhn**, a developer from Tunisia interested in building useful, reliable and well-structured applications.
 
----
+I'm currently developing my skills across backend and frontend development, with a strong interest in understanding the fundamentals behind good software.
 
-## `02` — TECHNOLOGY STACK
+I care about more than making an application work. I want to understand how to make it:
 
-<div align="center">
+- **Clean** — readable, organized and maintainable.
+- **Efficient** — optimized code and database queries.
+- **Reliable** — consistent behavior and proper error handling.
+- **Scalable** — structured so applications can grow.
+- **Useful** — solving real problems with simple solutions.
 
-### CORE TECHNOLOGIES
+```bash
+amine@dev:~$ ./mindset.sh
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql&theme=dark" />
-
-### CURRENTLY LEARNING
-
-<img src="https://skillicons.dev/icons?i=laravel,react&theme=dark" />
-
-### NEXT ON MY ROADMAP
-
-<img src="https://skillicons.dev/icons?i=bootstrap,tailwind,vite&theme=dark" />
-
-### TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-
-</div>
-
----
-
-## `03` — SELECTED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/AmineLkhn?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-14213D?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-I use my projects to experiment, solve problems and improve my development skills.
-
----
-
-## `04` — GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AmineLkhn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090D18&title_color=60A5FA&icon_color=60A5FA" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmineLkhn&layout=compact&theme=tokyonight&hide_border=true&bg_color=090D18&title_color=60A5FA" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=AmineLkhn&theme=tokyonight&hide_border=true&background=090D18&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" />
-
-</div>
-
----
-
-## `05` — CURRENT OBJECTIVES
-
-```text
-[ IN PROGRESS ]  Improve PHP & JavaScript
-[ IN PROGRESS ]  Learn Laravel
-[ IN PROGRESS ]  Learn React
-[ UPCOMING     ]  Explore Bootstrap
-[ UPCOMING     ]  Explore Tailwind CSS
-[ UPCOMING     ]  Master Vite workflow
-[ FUTURE       ]  Build Full-Stack applications
+[01] Understand the problem
+[02] Design a solid solution
+[03] Build with clean code
+[04] Test and improve
+[05] Never stop learning
 ```
 
 ---
 
-## `06` — CONNECT
+## `02` — ENGINEERING PRINCIPLES
 
-<div align="center">
+| Area         | My focus                                      |
+| :----------- | :-------------------------------------------- |
+| Code Quality | Readability, simplicity and maintainability   |
+| Architecture | Separation of concerns and reusable code      |
+| Performance  | Efficient logic and optimized queries         |
+| Databases    | Relationships, normalization and indexing     |
+| Backend      | Security, validation and reliable APIs        |
+| Frontend     | Responsive, accessible and minimal interfaces |
+| Quality      | Testing, debugging and continuous improvement |
 
-<a href="https://github.com/AmineLkhn">
-  <img src="https://img.shields.io/badge/GitHub-090D18?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+---
 
-<br/><br/>
+## `03` — TECHNOLOGY STACK
 
-**Building. Breaking. Learning. Improving.**
+**Core Technologies**
 
-<sub>Designed & developed by Amine Lkhn · 2026</sub>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=html,css,js,php,mysql&theme=dark](https://skillicons.dev/icons?i=html,css,js,php,mysql\&theme=dark)" />
+\</div>
 
-</div>
+**Currently Learning**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:090D18&height=100&section=footer" width="100%" />
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=laravel,react&theme=dark](https://skillicons.dev/icons?i=laravel,react\&theme=dark)" />
+\</div>
+
+**Exploring Next**
+
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=tailwind,bootstrap,vite&theme=dark](https://skillicons.dev/icons?i=tailwind,bootstrap,vite\&theme=dark)" />
+\</div>
+
+**Tools**
+
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" />
+\</div>
+
+---
+
+## `04` — CURRENT ENGINEERING FOCUS
+
+**PHP & Backend Development**
+
+- Strengthening PHP fundamentals and OOP.
+- Improving code structure and reusability.
+- Understanding SOLID principles and clean architecture.
+- Learning better security and error-handling practices.
+
+**MySQL & Database Design**
+
+- Database normalization and relational design.
+- One-to-one, one-to-many and many-to-many relationships.
+- SQL joins and efficient queries.
+- Indexing and query optimization.
+- Data integrity and database performance.
+
+**Laravel & React**
+
+- Understanding Laravel MVC and Eloquent ORM.
+- Working with relationships, validation and middleware.
+- Learning React components, hooks and state.
+- Building reusable and maintainable applications.
+
+**Modern Frontend**
+
+- Tailwind CSS and Bootstrap.
+- Vite and modern development workflows.
+- Responsive design and accessibility.
+- Minimal, consistent user interfaces.
+
+---
+
+## `05` — PROJECTS & BUILDING
+
+I believe projects are where knowledge becomes real experience.
+
+My focus is on developing applications that demonstrate:
+
+- Good architecture and organization.
+- Clean and maintainable code.
+- Thoughtful database design.
+- Performance and reliability.
+- Simple and intuitive user experiences.
+
+\<div align="center">
+
+\<a href="[https://github.com/AmineLkhn?tab=repositories](https://github.com/AmineLkhn?tab=repositories)">
+&#x20; \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\</div>
+
+---
+
+## `06` — GITHUB ANALYTICS
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=AmineLkhn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=60A5FA&icon_color=60A5FA](https://github-readme-stats.vercel.app/api?username=AmineLkhn\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=080D18\&title_color=60A5FA\&icon_color=60A5FA)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AmineLkhn&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=60A5FA](https://github-readme-stats.vercel.app/api/top-langs/?username=AmineLkhn\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=080D18\&title_color=60A5FA)" />
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=AmineLkhn&theme=tokyonight&hide_border=true&background=080D18&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA](https://streak-stats.demolab.com?user=AmineLkhn\&theme=tokyonight\&hide_border=true\&background=080D18\&ring=60A5FA\&fire=60A5FA\&currStreakLabel=60A5FA)" />
+
+\</div>
+
+---
+
+## `07` — THE ROAD AHEAD
+
+```text
+ENGINEERING ROADMAP
+
+[ IN PROGRESS ] PHP fundamentals & OOP
+[ IN PROGRESS ] MySQL & relational databases
+[ IN PROGRESS ] Laravel
+[ IN PROGRESS ] React
+[ EXPLORING ] Tailwind CSS & Bootstrap
+[ EXPLORING ] Vite & modern tooling
+[ FUTURE ] Software architecture
+[ FUTURE ] Testing & automation
+[ FUTURE ] Advanced performance optimization
+[ FUTURE ] More programming languages
+```
+
+---
+
+\<div align="center">
+
+### THINK CLEARLY. BUILD CAREFULLY. IMPROVE CONSTANTLY.
+
+*Good software is not just about what you build, but how you build it.*
+
+\<br/>
+
+\<a href="[https://github.com/AmineLkhn](https://github.com/AmineLkhn)">   \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S_CONNECT-181717?style=for-the-badge&logo=github&logoColor=white" /> \</a>
+
+\<br/>\<br/>
+
+\<sub>AMINE.LKHN · Always learning, always improving.\</sub>
+
+\</div>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:174EA6,100:080D18&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:174EA6,100:080D18\&height=100\&section=footer)" />
