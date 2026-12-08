@@ -111,9 +111,7 @@ A Discord bot project built with JavaScript, Node.js and Discord.js.
 
 I'm always happy to connect with other developers, exchange ideas, and learn new things.
 
-[![GitHub](https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn)
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0969DA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aminelakhnech)
+[![GitHub](https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0969DA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aminelakhnech)
 
 ---
 
