@@ -1,46 +1,32 @@
+![Profile Banner](https://capsule-render.vercel.app/api?type=rect&height=200&color=0:080D18,50:101F3B,100:174EA6&text=AMINE%20LK HN&fontColor=FFFFFF&fontSize=60&fontAlignY=45&desc=WEB%20DEVELOPER%20%7C%20APPLICATION%20BUILDER&descAlignY=70&descSize=14)
 
-![Header](https://capsule-render.vercel.app/api?type=rect&height=220&color=0:080D18,50:101F3B,100:174EA6&text=AMINE.LKHN&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=SOFTWARE%20DEVELOPMENT%20%7C%20ENGINEERING%20MINDSET&descAlignY=68&descSize=13)
+# Hi, I'm Amine 👋
 
-# Hey, I'm Amine Lkhn 👋
+### Web Developer | Building Websites & Applications
 
-### Building software with purpose.
+I'm a web developer from Tunisia who enjoys creating websites and applications, learning new technologies, and turning ideas into practical projects.
 
-**Clean Code · Solid Foundations · Better Architecture**
+I mainly work with PHP, MySQL, JavaScript, HTML and CSS. I'm currently learning Laravel and React while improving my development skills.
 
-[![GitHub](https://img.shields.io/badge/GitHub-AmineLkhn-181717?style=flat&logo=github)](https://github.com/AmineLkhn)
-[![Profile Views](https://komarev.com/ghpvc/?username=AmineLkhn&style=flat&color=2563EB)](https://github.com/AmineLkhn)
-
----
-
-## 01. About Me
-
-I'm a developer from Tunisia interested in building useful, reliable, and well-structured applications.
-
-I'm currently developing my skills in backend and frontend development.
-
-I believe good software should be:
-
-- **Clean:** readable and maintainable code.
-- **Efficient:** optimized logic and database queries.
-- **Reliable:** consistent behavior and proper error handling.
-- **Scalable:** organized architecture that can grow.
-- **Useful:** solving real problems.
-
-```text
-MY DEVELOPMENT MINDSET
-
-01. Understand the problem
-02. Plan the solution
-03. Write clean code
-04. Test and improve
-05. Keep learning
-```
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/AmineLkhn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aminelakhnech)
 
 ---
 
-## 02. Technology Stack
+## About Me
 
-**Core Technologies**
+- 🌍 Based in Tunisia.
+- 💻 Interested in web development and application building.
+- 🔧 Working with PHP, MySQL, JavaScript, HTML and CSS.
+- 📚 Currently learning Laravel and React.
+- 🎯 Improving my coding skills, database design and application structure.
+- 🚀 Interested in building useful projects and learning by doing.
+
+---
+
+## Technologies & Tools
+
+**Core Skills**
 
 ![My Skills](https://skillicons.dev/icons?i=html,css,js,php,mysql&theme=dark)
 
@@ -48,86 +34,61 @@ MY DEVELOPMENT MINDSET
 
 ![Learning](https://skillicons.dev/icons?i=laravel,react&theme=dark)
 
-**Exploring Next**
+**Exploring**
 
 ![Exploring](https://skillicons.dev/icons?i=tailwind,bootstrap,vite&theme=dark)
 
-**Tools**
+**Development Tools**
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)
 
 ---
 
-## 03. What I'm Working On
+## What I'm Learning
 
-| Area | Current Focus |
+| Technology | Focus |
 |---|---|
-| PHP | Fundamentals, OOP, clean code |
-| MySQL | Database design, relationships, optimization |
-| Laravel | MVC, Eloquent, validation, middleware |
-| React | Components, hooks, state |
-| Frontend | Responsive design, Tailwind, Bootstrap |
-| Development | Architecture, debugging, performance |
+| PHP | OOP, fundamentals and clean code |
+| MySQL | Database design and relationships |
+| Laravel | MVC, Eloquent and application development |
+| React | Components, hooks and state |
+| JavaScript | Better logic and interactive websites |
+| Tailwind CSS | Modern and responsive interfaces |
+| Bootstrap | Faster frontend development |
+| Vite | Modern development workflow |
 
 ---
 
-## 04. Engineering Principles
+## My Development Goals
 
-Things I want to improve with every project:
-
-- Code quality and maintainability.
-- Database structure and relationships.
-- Application security.
-- Performance and optimization.
-- Separation of concerns.
-- Reusable components.
-- Simple and intuitive user experiences.
+- Build useful websites and applications.
+- Improve PHP and JavaScript skills.
+- Understand database relationships and design.
+- Write cleaner and more organized code.
+- Improve application performance.
+- Learn modern web development tools.
+- Turn ideas into real projects.
 
 ---
 
-## 05. Projects
+## GitHub Statistics
 
-I believe projects are where knowledge becomes real experience.
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AmineLkhn&show_icons=true&hide_border=true&theme=tokyonight)
 
-I'm focused on building applications that demonstrate good architecture, thoughtful database design, clean code, and practical problem-solving.
-
-**Explore my repositories:**
-
-[![Repositories](https://img.shields.io/badge/Explore_My_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn?tab=repositories)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmineLkhn&layout=compact&hide_border=true&theme=tokyonight)
 
 ---
 
-## 06. GitHub Statistics
+## Let's Connect
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AmineLkhn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D18)
+I'm always interested in learning, building projects and connecting with other developers.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmineLkhn&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D18)
+[![GitHub](https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github)](https://github.com/AmineLkhn)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=AmineLkhn&theme=tokyonight&hide_border=true&background=080D18)
-
----
-
-## 07. Learning Roadmap
-
-```text
-[ IN PROGRESS ] PHP & OOP
-[ IN PROGRESS ] MySQL & Database Design
-[ IN PROGRESS ] Laravel
-[ IN PROGRESS ] React
-[ EXPLORING   ] Tailwind CSS
-[ EXPLORING   ] Bootstrap
-[ EXPLORING   ] Vite
-[ FUTURE      ] Software Architecture
-[ FUTURE      ] Testing & Automation
-[ FUTURE      ] Advanced Performance
-```
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aminelakhnech)
 
 ---
 
-### THINK CLEARLY. BUILD CAREFULLY. IMPROVE CONSTANTLY.
+*Learning, building, and improving one project at a time.*
 
-*Always learning. Always building. Always improving.*
-
-[GitHub](https://github.com/AmineLkhn) · [My Repositories](https://github.com/AmineLkhn?tab=repositories)
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:174EA6,100:080D18&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:174EA6,100:080D18&height=90&section=footer)
