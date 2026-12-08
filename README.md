@@ -8,7 +8,8 @@ I'm a web developer from Tunisia who enjoys turning ideas into practical project
 
 My main technologies are **PHP, MySQL, JavaScript, HTML and CSS**. I'm currently learning **Laravel and React**.
 
-[GitHub](https://github.com/AmineLkhn) · [LinkedIn](https://www.linkedin.com/in/aminelakhnech)
+[![GitHub](https://img.shields.io/badge/VIEW_GITHUB-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn)
+[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0969DA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aminelakhnech)
 
 ---
 
@@ -72,7 +73,7 @@ A web project that I'm continuing to develop and improve.
 
 **Status:** In progress
 
-[Explore RandoTime →](https://github.com/AmineLkhn/RandoTime)
+[![Explore RandoTime](https://img.shields.io/badge/EXPLORE_RANDOTIME-1677FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn/RandoTime)
 
 ---
 
@@ -86,11 +87,11 @@ A Discord bot project built with JavaScript, Node.js and Discord.js.
 
 **Status:** In development
 
-[Explore DiscordBox →](https://github.com/AmineLkhn/DiscordBox)
+[![Explore DiscordBox](https://img.shields.io/badge/EXPLORE_DISCORDBOX-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/AmineLkhn/DiscordBox)
 
 ---
 
-[Explore all my repositories](https://github.com/AmineLkhn?tab=repositories)
+[![Explore All Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn?tab=repositories)
 
 ---
 
@@ -110,8 +111,9 @@ A Discord bot project built with JavaScript, Node.js and Discord.js.
 
 I'm always happy to connect with other developers, exchange ideas, and learn new things.
 
-- **GitHub:** [AmineLkhn](https://github.com/AmineLkhn)
-- **LinkedIn:** [Amine Lakhnech](https://www.linkedin.com/in/aminelakhnech)
+[![GitHub](https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn)
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0969DA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aminelakhnech)
 
 ---
 
