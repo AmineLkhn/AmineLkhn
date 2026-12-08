@@ -1,14 +1,30 @@
-# Amine Lakhnech 👋
+# Amine Lakhnech
 
-### Web Developer | Building Websites & Applications
+### 👨‍💻 Web Developer · Application Builder
 
-I'm a web developer from Tunisia. I enjoy building websites and applications, exploring new technologies, and turning ideas into practical projects.
+**Turning ideas into useful websites and applications.**
 
-I mainly work with PHP, MySQL, JavaScript, HTML and CSS. Currently learning Laravel and React.
+I'm a web developer from Tunisia passionate about building practical web experiences and applications. I enjoy exploring technologies, solving problems, and continuously improving how I write and organize code.
 
-[GitHub](https://github.com/AmineLkhn) · [LinkedIn](https://www.linkedin.com/in/aminelakhnech)
+I work mainly with **PHP, MySQL, JavaScript, HTML and CSS**, and I'm currently exploring **Laravel and React**.
 
-**Technologies I use**
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AmineLkhn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aminelakhnech)
+
+---
+
+## 👋 A Little About Me
+
+- 🌍 Based in Tunisia.
+- 💻 Interested in web development and application building.
+- 🧩 I enjoy turning ideas into practical projects.
+- 📚 Always learning and experimenting with new technologies.
+- 🎯 Focused on clean code, database design and better application structure.
+- 🚀 Learning by building, testing and improving.
+
+## 🛠️ Technologies
+
+**Main Technologies**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -16,81 +32,75 @@ I mainly work with PHP, MySQL, JavaScript, HTML and CSS. Currently learning Lara
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Currently learning**
+**Currently Learning**
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
----
-
-## About Me
-
-- 🌍 Based in Tunisia.
-- 💻 Focused on web development and application building.
-- 🔧 Working with PHP, MySQL, JavaScript, HTML and CSS.
-- 📚 Learning Laravel and React.
-- 🎯 Improving database design, code quality and application structure.
-- 🚀 Building projects to learn and gain practical experience.
-
-## Technologies
-
-**Languages and Database**
-- PHP
-- JavaScript
-- HTML
-- CSS
-- MySQL
-
-**Currently Learning**
-- Laravel
-- React
-
 **Exploring**
-- Tailwind CSS
-- Bootstrap
-- Vite
+
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 **Tools**
-- Git
-- GitHub
-- Visual Studio Code
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## What I'm Working On
+## 🚀 What I'm Working On
 
-- Improving my PHP and JavaScript skills.
-- Learning how to build applications with Laravel.
-- Exploring frontend development with React.
-- Understanding database relationships and design.
-- Writing clean, organized and maintainable code.
-- Building useful websites and applications.
+| Area | My Focus |
+|---|---|
+| PHP | Fundamentals, OOP and clean code |
+| MySQL | Database design and relationships |
+| Laravel | MVC, Eloquent and application development |
+| React | Components, hooks and state |
+| JavaScript | Interactive and dynamic websites |
+| Frontend | Responsive and user-friendly interfaces |
 
----
+## 💡 What Matters to Me
 
-## My Goals
-
-- Build more real-world projects.
-- Improve backend and frontend development.
-- Learn modern web technologies.
-- Create applications that solve practical problems.
-- Keep learning and improving with every project.
-
----
-
-## GitHub
-
-You can explore my work and projects here:
-
-[View My Repositories](https://github.com/AmineLkhn?tab=repositories)
+- Writing readable and maintainable code.
+- Building applications with clear structure.
+- Designing databases carefully.
+- Improving performance and reliability.
+- Creating simple experiences that solve real problems.
+- Learning something new with every project.
 
 ---
 
-## Let's Connect
+## 📂 My Projects
 
-- GitHub: [@AmineLkhn](https://github.com/AmineLkhn)
-- LinkedIn: [Amine Lakhnech](https://www.linkedin.com/in/aminelakhnech)
+I use personal projects to explore ideas, practice new technologies and improve my development skills.
+
+**Interested in what I'm building?**
+
+[![Explore Repositories](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmineLkhn?tab=repositories)
 
 ---
 
-*Learning, building, and improving one project at a time.*
+## 🎯 My Goals
+
+- Build more complete web applications.
+- Become more confident with PHP and Laravel.
+- Improve my JavaScript and React skills.
+- Understand database design in depth.
+- Explore modern frontend tools.
+- Turn more ideas into real projects.
+
+---
+
+## 🤝 Let's Connect
+
+Have an interesting idea, project or opportunity? Feel free to connect.
+
+- **GitHub:** [AmineLkhn](https://github.com/AmineLkhn)
+- **LinkedIn:** [Amine Lakhnech](https://www.linkedin.com/in/aminelakhnech)
+
+---
+
+*Build. Learn. Improve. Repeat.*
