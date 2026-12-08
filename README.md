@@ -1,94 +1,83 @@
-![Profile Banner](https://capsule-render.vercel.app/api?type=rect&height=200&color=0:080D18,50:101F3B,100:174EA6&text=AMINE%20LK HN&fontColor=FFFFFF&fontSize=60&fontAlignY=45&desc=WEB%20DEVELOPER%20%7C%20APPLICATION%20BUILDER&descAlignY=70&descSize=14)
-
-# Hi, I'm Amine 👋
+# Amine Lakhnech 👋
 
 ### Web Developer | Building Websites & Applications
 
-I'm a web developer from Tunisia who enjoys creating websites and applications, learning new technologies, and turning ideas into practical projects.
+I'm a web developer from Tunisia. I enjoy building websites and applications, exploring new technologies, and turning ideas into practical projects.
 
-I mainly work with PHP, MySQL, JavaScript, HTML and CSS. I'm currently learning Laravel and React while improving my development skills.
+I mainly work with PHP, MySQL, JavaScript, HTML and CSS. Currently learning Laravel and React.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/AmineLkhn)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aminelakhnech)
+[GitHub](https://github.com/AmineLkhn) · [LinkedIn](https://www.linkedin.com/in/aminelakhnech)
 
 ---
 
 ## About Me
 
 - 🌍 Based in Tunisia.
-- 💻 Interested in web development and application building.
+- 💻 Focused on web development and application building.
 - 🔧 Working with PHP, MySQL, JavaScript, HTML and CSS.
-- 📚 Currently learning Laravel and React.
-- 🎯 Improving my coding skills, database design and application structure.
-- 🚀 Interested in building useful projects and learning by doing.
+- 📚 Learning Laravel and React.
+- 🎯 Improving database design, code quality and application structure.
+- 🚀 Building projects to learn and gain practical experience.
 
----
+## Technologies
 
-## Technologies & Tools
-
-**Core Skills**
-
-![My Skills](https://skillicons.dev/icons?i=html,css,js,php,mysql&theme=dark)
+**Languages and Database**
+- PHP
+- JavaScript
+- HTML
+- CSS
+- MySQL
 
 **Currently Learning**
-
-![Learning](https://skillicons.dev/icons?i=laravel,react&theme=dark)
+- Laravel
+- React
 
 **Exploring**
+- Tailwind CSS
+- Bootstrap
+- Vite
 
-![Exploring](https://skillicons.dev/icons?i=tailwind,bootstrap,vite&theme=dark)
-
-**Development Tools**
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)
-
----
-
-## What I'm Learning
-
-| Technology | Focus |
-|---|---|
-| PHP | OOP, fundamentals and clean code |
-| MySQL | Database design and relationships |
-| Laravel | MVC, Eloquent and application development |
-| React | Components, hooks and state |
-| JavaScript | Better logic and interactive websites |
-| Tailwind CSS | Modern and responsive interfaces |
-| Bootstrap | Faster frontend development |
-| Vite | Modern development workflow |
+**Tools**
+- Git
+- GitHub
+- Visual Studio Code
 
 ---
 
-## My Development Goals
+## What I'm Working On
 
-- Build useful websites and applications.
-- Improve PHP and JavaScript skills.
-- Understand database relationships and design.
-- Write cleaner and more organized code.
-- Improve application performance.
-- Learn modern web development tools.
-- Turn ideas into real projects.
+- Improving my PHP and JavaScript skills.
+- Learning how to build applications with Laravel.
+- Exploring frontend development with React.
+- Understanding database relationships and design.
+- Writing clean, organized and maintainable code.
+- Building useful websites and applications.
 
 ---
 
-## GitHub Statistics
+## My Goals
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AmineLkhn&show_icons=true&hide_border=true&theme=tokyonight)
+- Build more real-world projects.
+- Improve backend and frontend development.
+- Learn modern web technologies.
+- Create applications that solve practical problems.
+- Keep learning and improving with every project.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmineLkhn&layout=compact&hide_border=true&theme=tokyonight)
+---
+
+## GitHub
+
+You can explore my work and projects here:
+
+[View My Repositories](https://github.com/AmineLkhn?tab=repositories)
 
 ---
 
 ## Let's Connect
 
-I'm always interested in learning, building projects and connecting with other developers.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github)](https://github.com/AmineLkhn)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aminelakhnech)
+- GitHub: [@AmineLkhn](https://github.com/AmineLkhn)
+- LinkedIn: [Amine Lakhnech](https://www.linkedin.com/in/aminelakhnech)
 
 ---
 
 *Learning, building, and improving one project at a time.*
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:174EA6,100:080D18&height=90&section=footer)
